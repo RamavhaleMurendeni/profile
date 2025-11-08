@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: profile-website
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
